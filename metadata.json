@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CertiTrust - Certificate Verification System",
+  "description": "A high-performance React application for verifying and downloading digital certificates, featuring a mock backend with persistence and AI-driven validation insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
